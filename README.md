@@ -38,6 +38,8 @@ Cada medida tiene criticidad (alta, media, baja), una explicación y el comando 
 
 Prueba cada cambio en un equipo de pruebas y ten un acceso alternativo (consola física, KVM, consola del proveedor). Medidas como el firewall con política de denegar por defecto, el SSH solo con clave o el bloqueo de cuentas pueden dejarte sin acceso remoto si se aplican en mal orden. Los comandos de Windows usan SID y GUID en lugar de nombres traducidos para que funcionen también en Windows en español.
 
+> **¿Windows 11?** [GhostHardening](https://unfantasmaenelsistema.github.io/GhostHardening/) genera un script de PowerShell que audita, aplica y deshace muchas de estas medidas.
+
 ## ✨ Funciones
 
 - **Progreso guardado** en el navegador por sistema operativo.
