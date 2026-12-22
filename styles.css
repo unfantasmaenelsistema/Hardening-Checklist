@@ -146,6 +146,8 @@ main.single .os-panel { border-right: none; }
 .notice b { color: var(--med); }
 .notice-close { margin-left: auto; flex-shrink: 0; background: none; border: 1px solid var(--border2); color: var(--text-dim); border-radius: 6px; padding: 3px 9px; font-family: var(--mono); font-size: 0.62rem; cursor: pointer; }
 .notice-close:hover { color: var(--text-bright); border-color: var(--text-bright); }
+.os-link { font-size: 0.8rem; margin: 0 0 14px; color: var(--text); }
+.os-link a { color: var(--accent); font-weight: 600; }
 .footer { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; padding: 14px 24px; border-top: 1px solid var(--border); font-family: var(--mono); font-size: 0.66rem; color: var(--text-dim); background: var(--surface); }
 .footer a { color: var(--accent); text-decoration: none; }
 .footer a:hover { text-decoration: underline; }
